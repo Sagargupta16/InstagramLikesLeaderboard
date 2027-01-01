@@ -18,8 +18,8 @@
   },
   "devDependencies": {
     "@types/node": "24.19.5",
-    "@typescript-eslint/eslint-plugin": "8.77.0",
-    "@typescript-eslint/parser": "8.77.0",
+    "@typescript-eslint/eslint-plugin": "8.79.0",
+    "@typescript-eslint/parser": "8.79.0",
     "css-loader": "7.1.5",
     "eslint": "9.39.5",
     "eslint-plugin-react": "7.37.5",
@@ -28,11 +28,11 @@
     "sass-loader": "17.2.0",
     "style-loader": "4.0.0",
     "ts-loader": "9.6.2",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typescript": "5.9.3",
-    "webpack": "5.114.4",
+    "webpack": "5.114.5",
     "webpack-cli": "7.3.4",
-    "webpack-dev-server": "6.4.1"
+    "webpack-dev-server": "6.5.0"
   },
   "overrides": {
     "qs": "6.17.2",
